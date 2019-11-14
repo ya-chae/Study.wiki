@@ -8,5 +8,5 @@
 
 ### 사용자 연구
 ---
-[1. 학습계획]() <br>
+[1. 학습계획](https://github.com/ya-chae/Study/wiki/%ED%95%99%EC%8A%B5%EA%B3%84%ED%9A%8D) <br>
 [2. 발견적 메모]()
