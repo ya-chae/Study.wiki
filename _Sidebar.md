@@ -7,3 +7,6 @@
 [5. 프로젝트 개요](https://github.com/ya-chae/Study/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94)<br>
 
 ### 사용자 연구
+---
+[1. 학습계획]()
+[2. 발견적 메모]()
