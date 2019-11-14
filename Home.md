@@ -5,4 +5,3 @@
 [3. 인터뷰(경청투어)](https://github.com/ya-chae/Study.wiki.git)<br>
 [4. 기회 워크숍](https://github.com/ya-chae/Study.wiki.git)<br>
 [5. 프로젝트 개요](https://github.com/ya-chae/Study.wiki.git)<br>
-[6. 전략 워크숍](https://github.com/ya-chae/Study.wiki.git)<br>
