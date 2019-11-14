@@ -9,4 +9,4 @@
 ### 사용자 연구
 ---
 [1. 학습계획](https://github.com/ya-chae/Study/wiki/%ED%95%99%EC%8A%B5%EA%B3%84%ED%9A%8D) <br>
-[2. 발견적 메모]()
+[2. 발견적 메모](https://github.com/ya-chae/Study/wiki/%EB%B0%9C%EA%B2%AC%EC%A0%81-%EB%A9%94%EB%AA%A8) <br>
