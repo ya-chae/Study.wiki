@@ -3,5 +3,5 @@
 [2. UX프로젝트 계획](https://github.com/ya-chae/Study.wiki.git) <br>
 [3. 인터뷰(경청투어)](https://github.com/ya-chae/Study.wiki.git)<br>
 [4. 기회 워크숍](https://github.com/ya-chae/Study.wiki.git)<br>
-[5. 프로젝트 개요](https://github.com/ya-chae/Study.wiki.git)<br>
+[5. 프로젝트 개요](https://github.com/ya-chae/Study/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94)<br>
 [6. 전략 워크숍](https://github.com/ya-chae/Study.wiki.git)<br>
