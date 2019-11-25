@@ -1,6 +1,5 @@
-### Home
----
-[Home]()<br>
+### [Home](https://github.com/ya-chae/Study/wiki)
+<br>
 
 ### 사용자 스토리 맵
 ---
