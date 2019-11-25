@@ -1,10 +1,9 @@
 ### [Home](https://github.com/ya-chae/Study/wiki)
-<br>
 
 ### 사용자 스토리 맵
 ---
 [1. 시작 전 필독!](https://github.com/ya-chae/Study/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8A%A4%ED%86%A0%EB%A6%AC-%EB%A7%B5-%EC%8B%9C%EC%9E%91-%EC%A0%84-%ED%95%84%EB%8F%85!)<br>
-[2. 큰그림]()<br>
+[2. 큰그림](https://github.com/ya-chae/Study/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8A%A4%ED%86%A0%EB%A6%AC-%EB%A7%B5-%ED%81%B0-%EA%B7%B8%EB%A6%BC)<br>
 
 ### UX 전략 수립 방법
 ---
