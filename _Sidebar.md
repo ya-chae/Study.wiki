@@ -5,6 +5,7 @@
 [2. 큰그림](https://github.com/ya-chae/Study/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8A%A4%ED%86%A0%EB%A6%AC-%EB%A7%B5-%ED%81%B0-%EA%B7%B8%EB%A6%BC)<br>
 [3. 더 적게 만들기 위한 계획](https://github.com/ya-chae/Study/wiki/%EB%8D%94-%EC%A0%81%EA%B2%8C-%EB%A7%8C%EB%93%A4%EA%B8%B0-%EC%9C%84%ED%95%9C-%EA%B3%84%ED%9A%8D)<br>
 [4. 스토리 매핑의 6단계 프로세스](https://github.com/ya-chae/Study/wiki/%EC%8A%A4%ED%86%A0%EB%A6%AC-%EB%A7%A4%ED%95%91%EC%9D%98-6%EB%8B%A8%EA%B3%84-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4)<br>
+[4-1. 론 제프리스의 스토리 프로세스(3C)](https://github.com/ya-chae/Study/wiki/%EC%8A%A4%ED%86%A0%EB%A6%AC-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4) <br>
 
 ---
 ## UX 전략 수립 방법
