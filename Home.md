@@ -5,7 +5,7 @@
 [스토리 매핑의 6단계 프로세스](https://github.com/ya-chae/Study/wiki/%EC%8A%A4%ED%86%A0%EB%A6%AC-%EB%A7%A4%ED%95%91%EC%9D%98-6%EB%8B%A8%EA%B3%84-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4)<br>
 [스토리 프로세스 by 론 제프리스](https://github.com/ya-chae/Study/wiki/%EC%8A%A4%ED%86%A0%EB%A6%AC%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4-by-%EB%A1%A0-%EC%A0%9C%ED%94%84%EB%A6%AC%EC%8A%A4) <br>
 [더 좋은 스토리 이야기하기](https://github.com/ya-chae/Study/wiki/%EB%8D%94-%EC%A2%8B%EC%9D%80-%EC%8A%A4%ED%86%A0%EB%A6%AC-%EC%9D%B4%EC%95%BC%EA%B8%B0%ED%95%98%EA%B8%B0**)<br>
-[스토리카드 작성 방법](https://github.com/ya-chae/Study/wiki/%EC%B9%B4%EB%93%9C%EA%B0%80-%EC%A0%84%EB%B6%80%EB%8A%94-%EC%95%84%EB%8B%88%EB%8B%A4.)<br>
+[스토리카드 작성 방법](https://github.com/ya-chae/Study/wiki/%EC%8A%A4%ED%86%A0%EB%A6%AC%EC%B9%B4%EB%93%9C-%EC%9E%91%EC%84%B1-%EB%B0%A9%EB%B2%95)<br>
 
 ---
 
