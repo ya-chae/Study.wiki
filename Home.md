@@ -10,7 +10,10 @@
 [스토리 크기 쪼개기](https://github.com/ya-chae/Study/wiki/%EC%8A%A4%ED%86%A0%EB%A6%AC-%ED%81%AC%EA%B8%B0-%EC%AA%BC%EA%B0%9C%EA%B8%B0)<br>
 
 ---
+## 데이터 분석
+[앱 사용 데이터 분석](https://github.com/ya-chae/Study/wiki/%EC%95%B1-%EC%82%AC%EC%9A%A9-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B6%84%EC%84%9D)<br>
 
+---
 ## UX 전략 수립 방법
 [프로젝트 시작 전 질문해보기](https://github.com/ya-chae/Study/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%8B%9C%EC%9E%91-%EC%A0%84-%EC%A7%88%EB%AC%B8%ED%95%B4%EB%B3%B4%EA%B8%B0) <br>
 [UX프로젝트 계획](https://github.com/ya-chae/Study/wiki/UX-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B3%84%ED%9A%8D) <br>
@@ -19,7 +22,6 @@
 [학습계획](https://github.com/ya-chae/Study/wiki/%ED%95%99%EC%8A%B5%EA%B3%84%ED%9A%8D)<br>
 
 ---
-
 ## 이미지
 [이미지 포멧](https://github.com/ya-chae/Study/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80-%ED%8F%AC%EB%A9%A7)<br>
 [픽셀 밀도 이해하기](https://github.com/ya-chae/Study/wiki/%ED%94%BD%EC%85%80-%EB%B0%80%EB%8F%84-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0)<br>
