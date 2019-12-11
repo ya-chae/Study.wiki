@@ -10,6 +10,10 @@
 [스토리 크기 쪼개기](https://github.com/ya-chae/Study/wiki/%EC%8A%A4%ED%86%A0%EB%A6%AC-%ED%81%AC%EA%B8%B0-%EC%AA%BC%EA%B0%9C%EA%B8%B0)<br>
 
 ---
+## 기획
+[VOC](https://github.com/ya-chae/Study/wiki/VOC)
+
+---
 ## 데이터 분석
 [앱 사용 데이터 분석](https://github.com/ya-chae/Study/wiki/%EC%95%B1-%EC%82%AC%EC%9A%A9-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B6%84%EC%84%9D)<br>
 
