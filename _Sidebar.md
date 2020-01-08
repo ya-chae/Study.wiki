@@ -10,9 +10,6 @@
 ## 서비스 운영
 [Copywriting Skill](https://github.com/ya-chae/Study/wiki/%EA%B3%A0%EA%B0%9D%EC%9D%98-%EB%A7%88%EC%9D%8C%EC%9D%84-%EC%9B%80%EC%A7%81%EC%9D%B4%EB%8A%94-Copywriting-Skill)<br>
 [VOC를 근거로한 서비스 개선](https://github.com/ya-chae/Study/wiki/VOC%EB%A5%BC-%EA%B7%BC%EA%B1%B0%EB%A1%9C-%ED%95%9C-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EC%84%A0)<br>
-
----
-## 데이터 분석
 [앱 사용 데이터 분석](https://github.com/ya-chae/Study/wiki/%EC%95%B1-%EC%82%AC%EC%9A%A9-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B6%84%EC%84%9D)<br>
 
 
