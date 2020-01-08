@@ -8,7 +8,7 @@
 
 ---
 ## 서비스 운영
-[고객의 마음을 움직이는 Copywriting Skill]()<br>
+[Copywriting Skill]()<br>
 [VOC를 근거로한 서비스 개선](https://github.com/ya-chae/Study/wiki/VOC%EB%A5%BC-%EA%B7%BC%EA%B1%B0%EB%A1%9C-%ED%95%9C-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EC%84%A0)<br>
 
 ---
