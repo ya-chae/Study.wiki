@@ -5,7 +5,7 @@
 [카드는 단지 시작일 뿐이다.](https://github.com/ya-chae/Study/wiki/%EC%B9%B4%EB%93%9C%EB%8A%94-%EB%8B%A8%EC%A7%80-%EC%8B%9C%EC%9E%91%EC%9D%BC-%EB%BF%90%EC%9D%B4%EB%8B%A4.)<br><br>
 
 ---
-## 기획
+## 서비스 운영
 [VOC](https://github.com/ya-chae/Study/wiki/VOC)
 <br><br>
 
