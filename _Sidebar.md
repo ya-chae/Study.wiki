@@ -1,7 +1,7 @@
 **[Home](https://github.com/ya-chae/Study/wiki)**
 
 ## AWS
-[AWS 개요]()
+[AWS 개요](https://github.com/ya-chae/Study/wiki/AWS)
 
 ## 사용자 스토리 맵
 [사용자 스토리 맵](https://github.com/ya-chae/Study/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8A%A4%ED%86%A0%EB%A6%AC-%EB%A7%B5)<br>
