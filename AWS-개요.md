@@ -31,3 +31,8 @@
 <br>
 
 **관계형 데이터베이스 (RDS : Relational Databases Store)**
+
+<br>
+
+**API 게이트웨이 (API Gateway)**
+-REST API 및 Websock API를 생성, 게시, 유지 관리 모니터링, 보안을 할 수 있는 AWS서비스이다.
