@@ -26,3 +26,6 @@
 [픽셀 밀도 이해하기](https://github.com/ya-chae/Study/wiki/%ED%94%BD%EC%85%80-%EB%B0%80%EB%8F%84-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0)<br>
 [이미지 무료 사이트](https://github.com/ya-chae/Study/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80-%EB%AC%B4%EB%A3%8C-%EC%82%AC%EC%9D%B4%ED%8A%B8)<br>
 
+---
+### 기타
+[모바일 센서](https://github.com/ya-chae/Study/wiki/%EB%AA%A8%EB%B0%94%EC%9D%BC-%EC%84%BC%EC%84%9C)
