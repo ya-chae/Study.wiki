@@ -27,5 +27,5 @@
 [이미지 무료 사이트](https://github.com/ya-chae/Study/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80-%EB%AC%B4%EB%A3%8C-%EC%82%AC%EC%9D%B4%ED%8A%B8)<br>
 
 ---
-### 기타
+## 기타
 [모바일 센서](https://github.com/ya-chae/Study/wiki/%EB%AA%A8%EB%B0%94%EC%9D%BC-%EC%84%BC%EC%84%9C)
